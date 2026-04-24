@@ -3,7 +3,27 @@
 # ruby 4-hashes.rb
 
 # Hashes are lists of *key-value pairs*
+profile = {"name" => "Ben",
+"location" => "Evanston",
+"status" => "teaching ENTR-451"
+}
+p profile
+
 
 # Accessing data from the hash
 
+puts profile["name"]
+puts profile["location"]
+
+profile["status"] = {"description" => "teaching", "time" => "10:20am"}
+profile["age"] = 44
+
+p profile
+puts profile["status"]["time"]
+
 # More Complex Hashes
+timeline = [
+{"status" => "Began teaching", "time" => "8:30am"},
+{"status" => "Teaching", "time" => "10:20am"}]
+
+puts my_profile

@@ -3,10 +3,26 @@
 # ruby 3-arrays.rb
 
 # Arrays are lists of things
+foods = ["ramen", "onigiri", "yakisoba"]
+p foods
+
+numbers = [3,4,5,6]
+p numbers# Add to the array
+
+mixed = ["tacos", 3, true]
+p mixed
 
 # Accessing the array
+p foods[0]
+p foods[1]
+p foods[2]
+p foods[3]
 
-# Add to the array
+#add to the array
+#p foods + ["avocados"]
+foods << "avocados"
+p foods
+
 
 # There are lots of fun things you can do with arrays:
 # https://ruby-doc.org/core-2.7.0/Array.html
